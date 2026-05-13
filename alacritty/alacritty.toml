@@ -14,7 +14,7 @@ blink_interval = 500
 program = "/bin/ksh"
 args = ["-l"]
 
-# Strict keyboard matrix structure
+# Restructured keyboard macro array targets standard shell commands
 [[keyboard.bindings]]
 key = "N"
 mods = "Control|Shift"
@@ -23,7 +23,7 @@ action = "CreateNewWindow"
 [[keyboard.bindings]]
 key = "B"
 mods = "Control|Shift"
-command = { program = "/usr/local/bin/chromium" }
+command = { program = "chrome" }
 
 [colors.primary]
 background = "#282a36"
