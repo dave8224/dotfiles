@@ -10,8 +10,8 @@ size = 12.0
 style = { shape = "Beam", blinking = "Always" }
 blink_interval = 500
 
-# This forces OpenBSD to execute ~/.profile and ~/.kshrc automatically on window creation
-[shell]
+# Modern Alacritty syntax for login shell execution
+[terminal.shell]
 program = "/bin/ksh"
 args = ["-l"]
 
