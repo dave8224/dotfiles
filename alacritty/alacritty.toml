@@ -10,10 +10,20 @@ size = 12.0
 style = { shape = "Beam", blinking = "Always" }
 blink_interval = 500
 
-# Modern Alacritty syntax for login shell execution
 [terminal.shell]
 program = "/bin/ksh"
 args = ["-l"]
+
+# Strict keyboard matrix structure
+[[keyboard.bindings]]
+key = "N"
+mods = "Control|Shift"
+action = "CreateNewWindow"
+
+[[keyboard.bindings]]
+key = "B"
+mods = "Control|Shift"
+command = { program = "/usr/local/bin/chromium" }
 
 [colors.primary]
 background = "#282a36"
@@ -38,15 +48,3 @@ blue = "#bd93f9"
 magenta = "#ff79c6"
 cyan = "#8be9fd"
 white = "#ffffff"
-
-[[keyboard.bindings]]
-key = "N"
-mods = "Control|Shift"
-action = "SpawnNewInstance"
-
-[[keyboard.bindings]]
-key = "B"
-mods = "Control|Shift"
-# Launches Chromium natively from your openbsd local bin path
-program = "/usr/local/bin/chromium"
-action = "Execute"
