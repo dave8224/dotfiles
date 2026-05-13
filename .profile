@@ -5,7 +5,6 @@ PATH=$HOME/bin:/bin:/sbin:/usr/bin:/usr/sbin:/usr/X11R6/bin:/usr/local/bin:/usr/
 export PATH HOME TERM
 
 export ALACRITTY_SOCKET=
-export TERM=alacritty
 alias grep='grep --color=auto'
 alias ls='colorls -G'
 
@@ -20,3 +19,4 @@ RESET="${CTRLA}${ESC}[0m${CTRLA}"
 # Uses standard '>' symbol for compatibility with ksh
 export PS1="${CYAN}\w ${PINK}>${RESET} "
 export ENV=$HOME/.kshrc
+xrdb -merge ~/.Xresources
