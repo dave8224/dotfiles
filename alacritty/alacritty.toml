@@ -38,3 +38,15 @@ blue = "#bd93f9"
 magenta = "#ff79c6"
 cyan = "#8be9fd"
 white = "#ffffff"
+
+[[keyboard.bindings]]
+key = "N"
+mods = "Control|Shift"
+action = "SpawnNewInstance"
+
+[[keyboard.bindings]]
+key = "B"
+mods = "Control|Shift"
+# Launches Chromium natively from your openbsd local bin path
+program = "/usr/local/bin/chromium"
+action = "Execute"
